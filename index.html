@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business English · Business Partner B2</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; min-height: 100%; font-family: 'Segoe UI', system-ui, sans-serif; background: #0F2A38; color: #1C2B3A; }
+
+  header {
+    background: #0F2A38;
+    padding: 56px 24px 44px;
+    text-align: center;
+    color: #fff;
+  }
+  header h1 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    letter-spacing: .01em;
+  }
+  header p {
+    margin-top: 10px;
+    color: rgba(255,255,255,.7);
+    font-size: 1.05rem;
+  }
+
+  main {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  .level-group { margin-bottom: 44px; }
+  .level-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #fff;
+    background: #C8891E;
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+    letter-spacing: .03em;
+  }
+
+  .course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 18px;
+  }
+
+  .course-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 22px 22px 20px;
+    text-decoration: none;
+    color: #1C2B3A;
+    box-shadow: 0 2px 10px rgba(15,42,56,.10);
+    border: 1px solid #E4E8EC;
+    transition: transform .15s ease, box-shadow .15s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .course-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15,42,56,.18);
+    border-color: #C8891E;
+  }
+  .course-card.review {
+    background: #EAF2F8;
+    border-color: #D3E4F0;
+  }
+  .course-card.review:hover {
+    border-color: #7FAFD1;
+  }
+  .course-card.review .course-code {
+    color: #3E7CB1;
+  }
+  .course-card.draft {
+    background: #FCEFE0;
+    border-color: #EAC088;
+  }
+  .course-card.draft:hover {
+    border-color: #D18F2F;
+  }
+  .course-card.draft .course-code {
+    color: #B4711A;
+  }
+  .course-card.draft .course-open {
+    color: #B4711A;
+  }
+  .course-card.draft .course-open::after {
+    content: " (not ready yet)";
+    font-weight: 400;
+  }
+  .course-code {
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    color: #C8891E;
+    text-transform: uppercase;
+  }
+  .course-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0F2A38;
+  }
+  .course-open {
+    margin-top: 8px;
+    font-size: .85rem;
+    font-weight: 600;
+    color: #14607A;
+  }
+
+  .empty-note {
+    color: rgba(255,255,255,.55);
+    font-size: .92rem;
+    text-align: center;
+    padding: 20px 0 0;
+  }
+
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: rgba(255,255,255,.4);
+    font-size: .82rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Business English</h1>
+  <p>Conversational English with teacher Nanda · Business Partner B2</p>
+</header>
+
+<main id="main">
+  <div class="level-group"><div class="level-title">Business Partner B2 · Speaking skills for work</div>
+  <div class="course-grid">
+  <a class="course-card " href="BP-B2-L1 - Joining a new team/index.html"><span class="course-code">Lesson 1</span><span class="course-title">Joining a new team</span><span class="course-open">Open lesson</span></a>
+  <a class="course-card " href="BP-B2-L2 - Understanding the meeting/index.html"><span class="course-code">Lesson 2</span><span class="course-title">Understanding the meeting</span><span class="course-open">Open lesson</span></a><a class="course-card draft" href="#" onclick="return false"><span class="course-code">Lesson 3</span><span class="course-title">Giving your update</span><span class="course-open">Coming soon</span></a><a class="course-card draft" href="#" onclick="return false"><span class="course-code">Lesson 4</span><span class="course-title">Disagreeing politely</span><span class="course-open">Coming soon</span></a>
+  <a class="course-card " href="BP-B2-4D - Negotiating strategies/index.html"><span class="course-code">Lesson 5</span><span class="course-title">Negotiating strategies</span><span class="course-open">Open lesson</span></a>
+  <a class="course-card draft" href="#" onclick="return false"><span class="course-code">Lesson 6</span><span class="course-title">Presenting your work</span><span class="course-open">Coming soon</span></a><a class="course-card draft" href="#" onclick="return false"><span class="course-code">Lesson 7</span><span class="course-title">Running a meeting</span><span class="course-open">Coming soon</span></a><a class="course-card draft" href="#" onclick="return false"><span class="course-code">Lesson 8</span><span class="course-title">After the meeting</span><span class="course-open">Coming soon</span></a>
+  </div></div>
+</main>
+
+<footer>Business Partner B2 · American English</footer>
+</body>
+</html>

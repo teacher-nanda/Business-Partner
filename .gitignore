@@ -1,0 +1,5 @@
+# Book resources (copyrighted, very large) stay on the computer only
+Business Partner.*
+_build/__pycache__/
+_build/tmp/
+.DS_Store
